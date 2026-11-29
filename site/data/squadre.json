@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T13:57:56+00:00",
+ "aggiornato": "2026-11-29T23:00:31+00:00",
  "societa": {
   "nome": "Biasola Rivalta Calcio",
   "nome_esteso": "Biasola-Rivalta Calcio A.P.S.",
@@ -145,8 +145,8 @@
      "data": "2026-11-29",
      "casa": "Pol. Biasola-Rivalta",
      "ospite": "Montefiorino",
-     "risultato": null,
-     "esito": null,
+     "risultato": "4-2",
+     "esito": "V",
      "noi": true,
      "ora": "14:30",
      "campo": "Rivalta Parrocchiale"
@@ -263,6 +263,23 @@
    "classifica": [
     {
      "squadra": "Coviolo",
+     "punti": 31,
+     "giocate": 11,
+     "valori": [
+      31,
+      11,
+      10,
+      1,
+      0,
+      22,
+      1,
+      21
+     ],
+     "noi": false,
+     "pos": 1
+    },
+    {
+     "squadra": "Eagles Virtus Ancora",
      "punti": 28,
      "giocate": 10,
      "valori": [
@@ -271,29 +288,29 @@
       9,
       1,
       0,
-      18,
-      1,
-      17
-     ],
-     "noi": false,
-     "pos": 1
-    },
-    {
-     "squadra": "Eagles Virtus Ancora",
-     "punti": 25,
-     "giocate": 9,
-     "valori": [
-      25,
-      9,
-      8,
-      1,
-      0,
-      26,
-      3,
-      23
+      29,
+      4,
+      25
      ],
      "noi": false,
      "pos": 2
+    },
+    {
+     "squadra": "Folese",
+     "punti": 21,
+     "giocate": 11,
+     "valori": [
+      21,
+      11,
+      7,
+      0,
+      4,
+      21,
+      17,
+      4
+     ],
+     "noi": false,
+     "pos": 3
     },
     {
      "squadra": "Salvaterra",
@@ -310,102 +327,85 @@
       4
      ],
      "noi": false,
-     "pos": 3
+     "pos": 4
     },
     {
      "squadra": "Bosco",
      "punti": 18,
-     "giocate": 10,
+     "giocate": 11,
      "valori": [
       18,
-      10,
+      11,
       5,
       3,
-      2,
-      14,
-      10,
-      4
-     ],
-     "noi": false,
-     "pos": 4
-    },
-    {
-     "squadra": "Folese",
-     "punti": 18,
-     "giocate": 10,
-     "valori": [
-      18,
-      10,
-      6,
-      0,
-      4,
-      19,
-      16,
-      3
+      3,
+      15,
+      13,
+      2
      ],
      "noi": false,
      "pos": 5
     },
     {
-     "squadra": "Montefiorino",
-     "punti": 16,
-     "giocate": 10,
+     "squadra": "Felina",
+     "punti": 17,
+     "giocate": 11,
      "valori": [
-      16,
-      10,
+      17,
+      11,
       5,
-      1,
+      2,
       4,
-      18,
-      22,
-      -4
+      23,
+      19,
+      4
      ],
      "noi": false,
      "pos": 6
     },
     {
-     "squadra": "Felina",
-     "punti": 14,
-     "giocate": 10,
+     "squadra": "Pol. Biasola-Rivalta",
+     "punti": 16,
+     "giocate": 12,
      "valori": [
-      14,
-      10,
-      4,
-      2,
-      4,
-      21,
+      16,
+      12,
+      5,
+      1,
+      6,
+      23,
       19,
-      2
+      4
      ],
-     "noi": false,
+     "noi": true,
      "pos": 7
     },
     {
-     "squadra": "Pol. Biasola-Rivalta",
-     "punti": 13,
+     "squadra": "Montefiorino",
+     "punti": 16,
      "giocate": 11,
      "valori": [
-      13,
+      16,
       11,
-      4,
+      5,
       1,
-      6,
-      19,
-      17,
-      2
+      5,
+      20,
+      26,
+      -6
      ],
-     "noi": true,
+     "noi": false,
      "pos": 8
     },
     {
      "squadra": "Collagna",
-     "punti": 13,
-     "giocate": 10,
+     "punti": 14,
+     "giocate": 11,
      "valori": [
-      13,
-      10,
+      14,
+      11,
       4,
-      1,
+      2,
       5,
       13,
       24,
@@ -417,16 +417,16 @@
     {
      "squadra": "Saxum United",
      "punti": 11,
-     "giocate": 10,
+     "giocate": 11,
      "valori": [
       11,
-      10,
+      11,
       3,
       2,
-      5,
+      6,
       13,
-      15,
-      -2
+      17,
+      -4
      ],
      "noi": false,
      "pos": 10
@@ -434,29 +434,29 @@
     {
      "squadra": "Amici di Davide",
      "punti": 8,
-     "giocate": 10,
+     "giocate": 11,
      "valori": [
       8,
-      10,
+      11,
       2,
       2,
-      6,
-      13,
-      20,
-      -7
+      7,
+      14,
+      22,
+      -8
      ],
      "noi": false,
      "pos": 11
     },
     {
      "squadra": "Levizzano",
-     "punti": 4,
-     "giocate": 10,
+     "punti": 5,
+     "giocate": 11,
      "valori": [
-      4,
-      10,
+      5,
+      11,
       1,
-      1,
+      2,
       8,
       16,
       26,
@@ -468,16 +468,16 @@
     {
      "squadra": "Real Casina 04 U21",
      "punti": 2,
-     "giocate": 11,
+     "giocate": 12,
      "valori": [
       2,
-      11,
+      12,
       0,
       2,
-      9,
+      10,
       12,
-      33,
-      -21
+      37,
+      -25
      ],
      "noi": false,
      "pos": 13
@@ -1159,8 +1159,8 @@
      "data": "2026-11-29",
      "casa": "Pol. Biasola-Rivalta",
      "ospite": "Montefiorino",
-     "risultato": null,
-     "esito": null,
+     "risultato": "4-2",
+     "esito": "V",
      "noi": true,
      "ora": "14:30",
      "campo": "Rivalta Parrocchiale"
@@ -1170,7 +1170,7 @@
      "data": "2026-11-29",
      "casa": "Coviolo",
      "ospite": "Real Casina 04 U21",
-     "risultato": null,
+     "risultato": "4-0",
      "esito": null,
      "noi": false
     },
@@ -1179,7 +1179,7 @@
      "data": "2026-11-29",
      "casa": "Eagles Virtus Ancora",
      "ospite": "Bosco",
-     "risultato": null,
+     "risultato": "3-1",
      "esito": null,
      "noi": false
     },
@@ -1188,7 +1188,7 @@
      "data": "2026-11-29",
      "casa": "Felina",
      "ospite": "Saxum United",
-     "risultato": null,
+     "risultato": "2-0",
      "esito": null,
      "noi": false
     },
@@ -1197,7 +1197,7 @@
      "data": "2026-11-29",
      "casa": "Folese",
      "ospite": "Amici di Davide",
-     "risultato": null,
+     "risultato": "2-1",
      "esito": null,
      "noi": false
     },
@@ -1206,7 +1206,7 @@
      "data": "2026-11-29",
      "casa": "Levizzano",
      "ospite": "Collagna",
-     "risultato": null,
+     "risultato": "0-0",
      "esito": null,
      "noi": false
     },
