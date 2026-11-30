@@ -2,36 +2,36 @@
  "fonti": {
   "Calendario Prima Squadra": {
    "ok": true,
-   "quando": "2026-11-29T23:00:26+00:00",
+   "quando": "2026-11-30T02:31:09+00:00",
    "elementi": 156
   },
   "Classifica Prima Squadra": {
    "ok": true,
-   "quando": "2026-11-29T23:00:27+00:00",
+   "quando": "2026-11-30T02:31:09+00:00",
    "elementi": 13
   },
   "Google News e RSS": {
    "ok": true,
-   "quando": "2026-11-29T23:00:29+00:00",
+   "quando": "2026-11-30T02:31:12+00:00",
    "elementi": 16
   },
   "Comunicati FIGC Reggio Emilia": {
    "ok": true,
-   "quando": "2026-11-29T23:00:30+00:00",
+   "quando": "2026-11-30T02:31:13+00:00",
    "elementi": 0
   },
   "www.calcioreggiano.com/": {
    "ok": true,
-   "quando": "2026-11-29T23:00:31+00:00",
+   "quando": "2026-11-30T02:31:14+00:00",
    "elementi": 0
   },
   "www.calcioreggiano.com/news/news.aspx": {
    "ok": true,
-   "quando": "2026-11-29T23:00:31+00:00",
+   "quando": "2026-11-30T02:31:15+00:00",
    "elementi": 2
   }
  },
- "ultimo_aggiornamento": "2026-11-29T23:00:31+00:00",
+ "ultimo_aggiornamento": "2026-11-30T02:31:15+00:00",
  "figc_visti": [
   7458,
   7467,
