@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04T23:41:02+00:00",
+ "aggiornato": "2026-12-05T14:00:29+00:00",
  "societa": {
   "nome": "Biasola Rivalta Calcio",
   "nome_esteso": "Biasola-Rivalta Calcio A.P.S.",
@@ -280,13 +280,13 @@
     },
     {
      "squadra": "Eagles Virtus Ancora",
-     "punti": 28,
-     "giocate": 10,
+     "punti": 29,
+     "giocate": 11,
      "valori": [
-      28,
-      10,
+      29,
+      11,
       9,
-      1,
+      2,
       0,
       29,
       4,
@@ -364,6 +364,23 @@
      "pos": 6
     },
     {
+     "squadra": "Montefiorino",
+     "punti": 17,
+     "giocate": 12,
+     "valori": [
+      17,
+      12,
+      5,
+      2,
+      5,
+      20,
+      26,
+      -6
+     ],
+     "noi": false,
+     "pos": 7
+    },
+    {
      "squadra": "Pol. Biasola-Rivalta",
      "punti": 16,
      "giocate": 12,
@@ -378,23 +395,6 @@
       4
      ],
      "noi": true,
-     "pos": 7
-    },
-    {
-     "squadra": "Montefiorino",
-     "punti": 16,
-     "giocate": 11,
-     "valori": [
-      16,
-      11,
-      5,
-      1,
-      5,
-      20,
-      26,
-      -6
-     ],
-     "noi": false,
      "pos": 8
     },
     {
@@ -1031,7 +1031,7 @@
      "data": "2026-11-08",
      "casa": "Montefiorino",
      "ospite": "Eagles Virtus Ancora",
-     "risultato": null,
+     "risultato": "0-0",
      "esito": null,
      "noi": false
     },
