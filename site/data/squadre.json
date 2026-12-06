@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T14:11:35+00:00",
+ "aggiornato": "2026-12-06T23:07:11+00:00",
  "societa": {
   "nome": "Biasola Rivalta Calcio",
   "nome_esteso": "Biasola-Rivalta Calcio A.P.S.",
@@ -263,16 +263,16 @@
    "classifica": [
     {
      "squadra": "Coviolo",
-     "punti": 31,
-     "giocate": 11,
+     "punti": 32,
+     "giocate": 12,
      "valori": [
-      31,
-      11,
+      32,
+      12,
       10,
-      1,
+      2,
       0,
-      22,
-      1,
+      23,
+      2,
       21
      ],
      "noi": false,
@@ -296,34 +296,34 @@
      "pos": 2
     },
     {
-     "squadra": "Folese",
-     "punti": 21,
-     "giocate": 11,
+     "squadra": "Salvaterra",
+     "punti": 22,
+     "giocate": 12,
      "valori": [
-      21,
-      11,
+      22,
+      12,
       7,
-      0,
+      1,
       4,
-      21,
-      17,
-      4
+      23,
+      15,
+      8
      ],
      "noi": false,
      "pos": 3
     },
     {
-     "squadra": "Salvaterra",
-     "punti": 19,
-     "giocate": 11,
+     "squadra": "Folese",
+     "punti": 22,
+     "giocate": 12,
      "valori": [
-      19,
-      11,
-      6,
+      22,
+      12,
+      7,
       1,
       4,
+      23,
       19,
-      15,
       4
      ],
      "noi": false,
@@ -331,16 +331,16 @@
     },
     {
      "squadra": "Bosco",
-     "punti": 18,
-     "giocate": 11,
+     "punti": 19,
+     "giocate": 12,
      "valori": [
-      18,
-      11,
+      19,
+      12,
       5,
+      4,
       3,
-      3,
+      17,
       15,
-      13,
       2
      ],
      "noi": false,
@@ -349,16 +349,16 @@
     {
      "squadra": "Felina",
      "punti": 17,
-     "giocate": 11,
+     "giocate": 12,
      "valori": [
       17,
-      11,
+      12,
       5,
       2,
-      4,
+      5,
       23,
-      19,
-      4
+      23,
+      0
      ],
      "noi": false,
      "pos": 6
@@ -398,6 +398,23 @@
      "pos": 8
     },
     {
+     "squadra": "Saxum United",
+     "punti": 14,
+     "giocate": 12,
+     "valori": [
+      14,
+      12,
+      4,
+      2,
+      6,
+      14,
+      17,
+      -3
+     ],
+     "noi": false,
+     "pos": 9
+    },
+    {
      "squadra": "Collagna",
      "punti": 14,
      "giocate": 11,
@@ -412,37 +429,20 @@
       -11
      ],
      "noi": false,
-     "pos": 9
-    },
-    {
-     "squadra": "Saxum United",
-     "punti": 11,
-     "giocate": 11,
-     "valori": [
-      11,
-      11,
-      3,
-      2,
-      6,
-      13,
-      17,
-      -4
-     ],
-     "noi": false,
      "pos": 10
     },
     {
      "squadra": "Amici di Davide",
-     "punti": 8,
-     "giocate": 11,
+     "punti": 9,
+     "giocate": 12,
      "valori": [
-      8,
-      11,
+      9,
+      12,
       2,
-      2,
+      3,
       7,
-      14,
-      22,
+      15,
+      23,
       -8
      ],
      "noi": false,
@@ -451,16 +451,16 @@
     {
      "squadra": "Levizzano",
      "punti": 5,
-     "giocate": 11,
+     "giocate": 12,
      "valori": [
       5,
-      11,
+      12,
       1,
       2,
-      8,
+      9,
       16,
-      26,
-      -10
+      27,
+      -11
      ],
      "noi": false,
      "pos": 12
@@ -1103,7 +1103,7 @@
      "data": "2026-12-06",
      "casa": "Amici di Davide",
      "ospite": "Coviolo",
-     "risultato": null,
+     "risultato": "1-1",
      "esito": null,
      "noi": false
     },
@@ -1112,7 +1112,7 @@
      "data": "2026-12-06",
      "casa": "Bosco",
      "ospite": "Folese",
-     "risultato": null,
+     "risultato": "2-2",
      "esito": null,
      "noi": false
     },
@@ -1141,7 +1141,7 @@
      "data": "2026-12-06",
      "casa": "Salvaterra",
      "ospite": "Felina",
-     "risultato": null,
+     "risultato": "4-0",
      "esito": null,
      "noi": false
     },
@@ -1150,7 +1150,7 @@
      "data": "2026-12-06",
      "casa": "Saxum United",
      "ospite": "Levizzano",
-     "risultato": null,
+     "risultato": "1-0",
      "esito": null,
      "noi": false
     },
