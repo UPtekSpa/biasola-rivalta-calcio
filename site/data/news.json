@@ -1,5 +1,41 @@
 [
  {
+  "id": "316678ae5899",
+  "titolo": "Terza categoria: ottavi di finale di coppa",
+  "link": "https://www.calcioreggiano.com/news/dettaglio.aspx?idnews=8133",
+  "fonte": "calcioreggiano.com",
+  "tipo": "campionato",
+  "data": "2026-12-11T21:43:44+00:00",
+  "trovata": "2026-12-11T21:43:44+00:00",
+  "estratto": "Vincere il trofeo può aprire le porte alla Seconda",
+  "squadra": "prima-squadra"
+ },
+ {
+  "id": "f5ddb2d24582",
+  "titolo": "Comunicato Ufficiale n. 50 FIGC Reggio Emilia: le righe sulla Biasola",
+  "link": "https://www.figcreggioemilia.it/files/comunicati/2026/8011/CU50.pdf",
+  "fonte": "figcreggioemilia.it",
+  "tipo": "ufficiale",
+  "data": "2026-12-11T12:00:00+00:00",
+  "trovata": "2026-12-11T21:43:42+00:00",
+  "estratto": "BIASOLA RIVALTA · FOGLIANO A.S.D. BIASOLA-RIVALTA FOGLIANO COMUNALE 13/12/26 14:30 · FOGLIANO A.S.D. BIASOLA-RIVALTA FOGLIANO COMUNALE 13/12/26 14:30",
+  "squadra": "prima-squadra",
+  "righe": [
+   {
+    "sezione": "TERZA CATEGORIA",
+    "testo": "BIASOLA RIVALTA"
+   },
+   {
+    "sezione": "TERZA CATEGORIA",
+    "testo": "FOGLIANO A.S.D. BIASOLA-RIVALTA FOGLIANO COMUNALE 13/12/26 14:30"
+   },
+   {
+    "sezione": "FEMMINILE",
+    "testo": "FOGLIANO A.S.D. BIASOLA-RIVALTA FOGLIANO COMUNALE 13/12/26 14:30"
+   }
+  ]
+ },
+ {
   "id": "1d605cd55038",
   "titolo": "Comunicato Ufficiale n. 49 FIGC Reggio Emilia: le righe sulla Biasola",
   "link": "https://www.figcreggioemilia.it/files/comunicati/2026/7992/CU49.pdf",
