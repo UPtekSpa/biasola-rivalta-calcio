@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T21:59:23+00:00",
+ "aggiornato": "2026-12-15T13:13:35+00:00",
  "societa": {
   "nome": "Biasola Rivalta Calcio",
   "nome_esteso": "Biasola-Rivalta Calcio A.P.S.",
@@ -1945,8 +1945,8 @@
      "ora": "14:30",
      "casa": "Fogliano A.S.D.",
      "ospite": "Biasola-Rivalta",
-     "risultato": null,
-     "esito": null,
+     "risultato": "3-0",
+     "esito": "P",
      "noi": true,
      "fonte": "figc",
      "campo": "Fogliano Comunale"

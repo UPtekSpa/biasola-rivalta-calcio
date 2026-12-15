@@ -1,5 +1,37 @@
 [
  {
+  "id": "7414228a5a6b",
+  "titolo": "Comunicato Ufficiale n. 51 FIGC Reggio Emilia: le righe sulla Biasola",
+  "link": "https://www.figcreggioemilia.it/files/announcements/2026/8017/CU51.pdf",
+  "fonte": "figcreggioemilia.it",
+  "tipo": "ufficiale",
+  "data": "2026-12-15T12:00:00+00:00",
+  "trovata": "2026-12-15T13:13:33+00:00",
+  "estratto": "FOGLIANO A.S.D. BIASOLA-RIVALTA 3 - 0 · COSTETTI EDOARDO (BIASOLA-RIVALTA) PLUCHINO FEDERICO (BIASOLA-RIVALTA)",
+  "squadra": null,
+  "righe": [
+   {
+    "sezione": null,
+    "testo": "FOGLIANO A.S.D. BIASOLA-RIVALTA 3 - 0"
+   },
+   {
+    "sezione": null,
+    "testo": "COSTETTI EDOARDO (BIASOLA-RIVALTA) PLUCHINO FEDERICO (BIASOLA-RIVALTA)"
+   }
+  ]
+ },
+ {
+  "id": "841b47219c31",
+  "titolo": "MERCATO: GLI ULTIMI MOVIMENTI DAL CAMPIONATO DI PROMOZIONE FINO ALLA SECONDA CATEGORIA",
+  "link": "https://solodilettanti.it/mercato-gli-ultimi-movimenti-dal-campionato-di-promozione-fino-alla-seconda-categoria/",
+  "fonte": "solodilettanti.it",
+  "tipo": "campionato",
+  "data": "2026-12-15T10:55:08+00:00",
+  "trovata": "2026-12-15T13:13:31+00:00",
+  "estratto": "In Promozione la Pieve Nonantola ha tesserato il portiere Davide Brandoli, proveniente dal Monte San Pietro. Il Montecchio ha rescisso il contratto con l’attaccante, Guido Landini. Dalla Rubierese sono in uscita l’attaccante Giovanni Habib e il centrocampista Liguoro. In Prima Categoria dopo la prim",
+  "squadra": "prima-squadra"
+ },
+ {
   "id": "5ab59cb7bd73",
   "titolo": "Terza categoria: otto squadre promosse ai quarti",
   "link": "https://www.calcioreggiano.com/news/dettaglio.aspx?idnews=8139",
