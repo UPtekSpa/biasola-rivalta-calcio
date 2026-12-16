@@ -11,6 +11,31 @@
   "squadra": "prima-squadra"
  },
  {
+  "id": "0b3031ddcc68",
+  "titolo": "Comunicato Ufficiale n. 52 FIGC Reggio Emilia: le righe sulla Biasola",
+  "link": "https://www.figcreggioemilia.it/files/announcements/2026/8027/CU52.pdf",
+  "fonte": "figcreggioemilia.it",
+  "tipo": "ufficiale",
+  "data": "2026-12-16T12:00:00+00:00",
+  "trovata": "2026-12-16T23:21:51+00:00",
+  "estratto": "BIASOLA-RIVALTA BOSCO RIVALTA PARROCCHIALE 17/01/27 14:30 1R · INVICTA GAVASSETO A.S.D. BIASOLA-RIVALTA GAVASSETO PARROCCHIALE 16/01/27 15:00 1R · REGGIO UNITED CAMPAGNOLA REGGIO EMILIA BIASOLA 16/01/27 16:00 1R",
+  "squadra": null,
+  "righe": [
+   {
+    "sezione": "TERZA CATEGORIA",
+    "testo": "BIASOLA-RIVALTA BOSCO RIVALTA PARROCCHIALE 17/01/27 14:30 1R"
+   },
+   {
+    "sezione": "JUNIORES",
+    "testo": "INVICTA GAVASSETO A.S.D. BIASOLA-RIVALTA GAVASSETO PARROCCHIALE 16/01/27 15:00 1R"
+   },
+   {
+    "sezione": "GIOVANISSIMI",
+    "testo": "REGGIO UNITED CAMPAGNOLA REGGIO EMILIA BIASOLA 16/01/27 16:00 1R"
+   }
+  ]
+ },
+ {
   "id": "7414228a5a6b",
   "titolo": "Comunicato Ufficiale n. 51 FIGC Reggio Emilia: le righe sulla Biasola",
   "link": "https://www.figcreggioemilia.it/files/announcements/2026/8017/CU51.pdf",
