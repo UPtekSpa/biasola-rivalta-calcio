@@ -1,5 +1,27 @@
 [
  {
+  "id": "1064597575a4",
+  "titolo": "Coppa terza categoria: felina e fogliano volano in semifinale",
+  "link": "https://www.calcioreggiano.com/news/dettaglio.aspx?idnews=8148",
+  "fonte": "calcioreggiano.com",
+  "tipo": "campionato",
+  "data": "2026-12-22T12:25:59+00:00",
+  "trovata": "2026-12-22T12:25:59+00:00",
+  "estratto": "Il maltempo annulla le gare di Guastalla e Montecchio",
+  "squadra": "prima-squadra"
+ },
+ {
+  "id": "c39a7708fb4f",
+  "titolo": "MERCATO: MATTIA SERRA ALL’ATLETICO BIBBIANO CANOSSA E UN ATTACCANTE PER L’UBERSETTO",
+  "link": "https://solodilettanti.it/mercato-mattia-serra-allatletico-bibbiano-canossa-e-un-attaccante-per-lubersetto/",
+  "fonte": "solodilettanti.it",
+  "tipo": "campionato",
+  "data": "2026-12-22T12:17:24+00:00",
+  "trovata": "2026-12-22T12:25:57+00:00",
+  "estratto": "In Prima Categoria l’Atletico Bibbiano Canossa ha preso dal BOMA Fellegara l’esperto centrcampista, Mattia Serra (foto). Il nuovo allenatore del Boca Barco è il giovane Leonardo Iaquinta. In Seconda Categoria l’Ubersetto ha ingaggiato l’attaccante Darga Samir Faissal proveniente dal Fiorano.",
+  "squadra": "juniores"
+ },
+ {
   "id": "2a863c12f14f",
   "titolo": "MERCATO: RAMAN CHIBSAH COLPO DELLO UNITED ALBINEA. GLI ULTIMI MOVIMENTI DI MERCATO.",
   "link": "https://solodilettanti.it/mercato-raman-chibsah-colpo-dello-united-albinea-gli-ultimi-movimenti-di-mercato/",
@@ -868,17 +890,6 @@
     "testo": "BIASOLA-RIVALTA BOMA FELLEGARA REGGIO EMILIA BIASOLA 24/10/26 15:00 7A"
    }
   ]
- },
- {
-  "id": "31a326c3fd73",
-  "titolo": "Terza categoria: capoliste in trasferta per difendere il primato",
-  "link": "https://www.calcioreggiano.com/news/dettaglio.aspx?idnews=8044",
-  "fonte": "calcioreggiano.com",
-  "tipo": "campionato",
-  "data": "2026-10-23T09:45:34+00:00",
-  "trovata": "2026-10-23T09:45:34+00:00",
-  "estratto": "Sabato il campionato si apre con tre anticipi Torna l’ora legata, domenica calcio d’inizio alle 14,30",
-  "squadra": "prima-squadra"
  },
  {
   "id": "3b073d7cf157",
